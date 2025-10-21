@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
-			<Identity Language="en-US" Id="vscode-typescript-next" Version="6.0.20250909" Publisher="ms-vscode" />
+			<Identity Language="en-US" Id="vscode-typescript-next" Version="6.0.20251020" Publisher="ms-vscode" />
 			<DisplayName>JavaScript and TypeScript Nightly</DisplayName>
 			<Description xml:space="preserve">Enables typescript@next to power VS Code&apos;s built-in JavaScript and TypeScript support</Description>
 			<Tags>JavaScript,TypeScript,js,ts,nightly,javascriptreact,javascript,typescript,typescriptreact,__web_extension</Tags>
